@@ -1,0 +1,797 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "laravel/laravel",
+  "type": "project",
+  "description": "The skeleton application for the Laravel framework.",
+  "keywords": [
+    "laravel",
+    "framework"
+  ],
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "laravel/framework": "^13.17"
+  },
+  "require-dev": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Factories\\": "database/factories/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "scripts": {},
+  "extra": {
+    "laravel": {
+      "dont-discover": []
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {}
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "repositories": [
+    {
+      "packagist.org": false
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/laravel__framework",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "laravel/framework": "13.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/brick__math",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "brick/math": "1.0.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/doctrine__inflector",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "doctrine/inflector": "2.1.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/dragonmantank__cron-expression",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "dragonmantank/cron-expression": "3.6.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/fruitcake__php-cors",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "fruitcake/php-cors": "1.4.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/guzzlehttp__guzzle",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "guzzlehttp/guzzle": "8.5.4"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/guzzlehttp__promises",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "guzzlehttp/promises": "3.2.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/guzzlehttp__psr7",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "guzzlehttp/psr7": "3.5.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/guzzlehttp__uri-template",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "guzzlehttp/uri-template": "2.0.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/laravel__prompts",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "laravel/prompts": "0.3.27"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/laravel__serializable-closure",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "laravel/serializable-closure": "2.2.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__commonmark",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/commonmark": "2.10.7"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__flysystem",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/flysystem": "3.36.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__flysystem-local",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/flysystem-local": "3.35.3"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__uri",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/uri": "7.10.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/monolog__monolog",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "monolog/monolog": "3.13.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/nesbot__carbon",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "nesbot/carbon": "3.15.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/nunomaduro__termwind",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "nunomaduro/termwind": "2.4.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__container",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/container": "2.0.2"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__http-message",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/http-message": "2.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__log",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/log": "3.0.2"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__simple-cache",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/simple-cache": "3.0.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/ramsey__uuid",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "ramsey/uuid": "4.10.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__console",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/console": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__error-handler",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/error-handler": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__finder",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/finder": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__http-foundation",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/http-foundation": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__http-kernel",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/http-kernel": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__mailer",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/mailer": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__mime",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/mime": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php84",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php84": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php85",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php85": "1.44.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php86",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php86": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__process",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/process": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__routing",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/routing": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__uid",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/uid": "7.4.21"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__var-dumper",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/var-dumper": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/tijsverkoyen__css-to-inline-styles",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "tijsverkoyen/css-to-inline-styles": "2.4.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/vlucas__phpdotenv",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "vlucas/phpdotenv": "5.8.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/voku__portable-ascii",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "voku/portable-ascii": "2.1.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__http-client",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/http-client": "1.0.3"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__http-factory",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/http-factory": "1.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__deprecation-contracts",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/deprecation-contracts": "3.8.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php80",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php80": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php82",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php82": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__config",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/config": "1.2.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__event-dispatcher",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/event-dispatcher": "1.0.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__mime-type-detection",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/mime-type-detection": "1.17.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/league__uri-interfaces",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "league/uri-interfaces": "7.10.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/carbonphp__carbon-doctrine-types",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "carbonphp/carbon-doctrine-types": "3.2.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/psr__clock",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "psr/clock": "1.0.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__clock",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/clock": "7.4.21"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-mbstring",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-mbstring": "1.43.3"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-time",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-time": "1.42.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__translation",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/translation": "7.4.23"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/ramsey__collection",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "ramsey/collection": "2.1.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__service-contracts",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/service-contracts": "3.8.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__string",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/string": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__event-dispatcher",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/event-dispatcher": "7.4.17"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-ctype",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-ctype": "1.37.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-intl-idn",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-intl-idn": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-uuid",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-uuid": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__css-selector",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/css-selector": "7.4.22"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/graham-campbell__result-type",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "graham-campbell/result-type": "1.2.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/phpoption__phpoption",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "phpoption/phpoption": "1.10.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/dflydev__dot-access-data",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "dflydev/dot-access-data": "3.0.3"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-php83",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-php83": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__translation-contracts",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/translation-contracts": "3.8.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-intl-grapheme",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-intl-grapheme": "1.43.3"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__polyfill-intl-normalizer",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/polyfill-intl-normalizer": "1.43.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/symfony__event-dispatcher-contracts",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "symfony/event-dispatcher-contracts": "3.8.1"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/egulias__email-validator",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "egulias/email-validator": "4.0.4"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/nette__schema",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "nette/schema": "1.4.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/nette__utils",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "nette/utils": "4.1.6"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "/home/claude/lv/pkgs/doctrine__lexer",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "doctrine/lexer": "3.0.3"
+        }
+      }
+    }
+  ]
+}

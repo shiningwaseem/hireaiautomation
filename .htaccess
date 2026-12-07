@@ -1,0 +1,13 @@
+# HireAIAutomation: send every request to Laravel's public/ folder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Send www to the main domain (one address for Google)
+    RewriteCond %{HTTP_HOST} ^www\.hireaiautomation\.com$ [NC]
+    RewriteRule ^(.*)$ https://hireaiautomation.com/$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/\.well-known/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<FilesMatch "^\.env|composer\.(json|lock)|artisan$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,64 @@
+/* Admin additions: pipeline board, follow-ups, chat transcripts. Plain CSS so no Tailwind rebuild is needed. */
+
+.hx-attn-pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; border: 1px solid #E2E6F0; background: #fff; font-size: 14px; font-weight: 600; color: #5B6380; }
+.hx-attn-pill.is-hot { border-color: #FECDD3; background: #FFF1F2; color: #BE123C; }
+.hx-attn-pill.is-active { box-shadow: 0 0 0 2px #BE123C inset; }
+
+/* Board */
+.hx-board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 12px; align-items: start; }
+.hx-col { background: #F5F7FC; border: 1px solid #E8EBF3; border-radius: 18px; padding: 12px; min-height: 240px; display: flex; flex-direction: column; transition: background .15s, border-color .15s; }
+.hx-col.is-over { background: #EEF1FF; border-color: rgb(61 90 254 / .5); }
+.hx-col-head { display: flex; align-items: center; gap: 8px; padding: 2px 4px 8px; }
+.hx-col-head h3 { font-size: 14px; font-weight: 700; color: #0F1530; flex: 1; }
+.hx-col-dot { width: 9px; height: 9px; border-radius: 999px; background: var(--col); }
+.hx-col-count { font-size: 12px; font-weight: 700; color: #5B6380; background: #fff; border: 1px solid #E2E6F0; border-radius: 999px; padding: 1px 8px; }
+.hx-col-value { font-size: 12.5px; color: #5B6380; padding: 0 4px 8px; font-weight: 600; }
+.hx-col-body { display: grid; gap: 10px; align-content: start; flex: 1; min-height: 120px; }
+.hx-col-empty { display: none; text-align: center; font-size: 12.5px; color: #98A0B8; border: 1.5px dashed #D6DBE8; border-radius: 14px; padding: 18px 8px; }
+.hx-col-body:not(:has([data-lead])) .hx-col-empty { display: block; }
+.hx-col-more { margin-top: 10px; font-size: 13px; font-weight: 600; color: rgb(61 90 254); text-align: center; }
+
+.hx-card { background: #fff; border: 1px solid #E5E8F0; border-left: 3px solid var(--col); border-radius: 14px; padding: 12px; cursor: grab; box-shadow: 0 1px 2px rgb(15 21 48 / .04); transition: box-shadow .15s, transform .15s, opacity .15s; }
+.hx-card:hover { box-shadow: 0 10px 24px -14px rgb(15 21 48 / .35); }
+.hx-card.is-dragging { opacity: .45; transform: rotate(1deg); }
+.hx-card.is-due { border-color: #FECDD3; border-left-color: #E11D48; background: #FFFBFB; }
+.hx-card.is-saved { box-shadow: 0 0 0 2px #10B981; }
+.hx-card.is-error { box-shadow: 0 0 0 2px #E11D48; }
+.hx-card-name { font-size: 14.5px; font-weight: 700; color: #0F1530; line-height: 1.3; }
+.hx-card-name:hover { color: rgb(61 90 254); }
+.hx-card-value { font-size: 12px; font-weight: 700; color: #047857; background: #ECFDF5; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+.hx-card-co { font-size: 12.5px; color: #5B6380; margin-top: 2px; }
+.hx-card-int { font-size: 13px; color: #3A4160; margin-top: 6px; line-height: 1.45; }
+.hx-card-call, .hx-card-due { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 8px; }
+.hx-card-call { background: #F3EEFF; color: #6D28D9; }
+.hx-card-due { background: #FFE4E6; color: #BE123C; }
+.hx-card-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 11.5px; color: #98A0B8; }
+.hx-card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.hx-card-actions select { width: 100%; font-size: 12px; border: 1px solid #E2E6F0; border-radius: 8px; padding: 4px 6px; background: #fff; color: #3A4160; cursor: pointer; }
+
+/* Dashboard rows */
+.hx-dash-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 4px; border-bottom: 1px solid #EEF0F5; }
+.hx-dash-row:first-of-type { margin-top: 10px; }
+.hx-dash-row:last-child { border-bottom: 0; }
+.hx-dash-row:hover .font-semibold { color: rgb(61 90 254); }
+.hx-due-chip, .hx-call-chip { flex-shrink: 0; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.hx-due-chip { background: #FFE4E6; color: #BE123C; }
+.hx-call-chip { background: #F3EEFF; color: #6D28D9; }
+
+/* Chat transcript */
+.hx-transcript { display: grid; gap: 12px; }
+.hx-t-user, .hx-t-bot { max-width: 82%; border-radius: 16px; padding: 10px 14px; font-size: 14.5px; line-height: 1.6; }
+.hx-t-user { justify-self: end; background: rgb(61 90 254); color: #fff; border-bottom-right-radius: 6px; }
+.hx-t-bot { justify-self: start; background: #F5F7FC; color: #0F1530; border: 1px solid #E8EBF3; border-bottom-left-radius: 6px; }
+.hx-t-who { font-size: 11px; font-weight: 700; opacity: .7; margin-bottom: 2px; }
+
+/* Notices that may use colours missing from the compiled Tailwind build */
+.admin-card.border-amber-200 { border-color: #FDE68A; }
+.admin-card.bg-amber-50 { background: #FFFBEB; }
+.text-amber-900 { color: #78350F; }
+
+/* Utility classes used by the new admin views that are not in the compiled Tailwind file */
+.max-w-md { max-width: 28rem; }
+@media (min-width: 640px) { .sm\:justify-between { justify-content: space-between; } }
+@media (min-width: 1024px) { .lg\:justify-between { justify-content: space-between; } }
+@media (min-width: 1280px) { .xl\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
